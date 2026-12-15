@@ -2,7 +2,7 @@
 import turtle
 import random
 
-# Screen setup
+# Screen setup 
 sc = turtle.Screen()
 sc.setup(900, 600)
 sc.bgcolor("#01011B")
